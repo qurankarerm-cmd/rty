@@ -77,7 +77,6 @@ services:
     restart: unless-stopped
     environment:
       NODE_ENV: development
-      API_BASE_URL: http://server:5000/api
       NEXT_PUBLIC_API_URL: http://localhost:5000/api
     ports:
       - "3001:3001"
